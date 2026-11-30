@@ -1,0 +1,25 @@
+
+# Python virtual environment
+backend/venv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyd
+
+# Node dependencies
+frontend/node_modules/
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# Generated files
+*.log
+.DS_Store
